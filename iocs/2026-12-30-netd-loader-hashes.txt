@@ -1,6 +1,6 @@
 # Hashes embedded in loader.sh (a21b7cc7...5342), served from hxxp://175.100.42.26:8080/dist/<name>
 # component: agent | killer (competitor killer) | dlr (tiny downloader) | preload (LD_PRELOAD rootkit) | watchdog
-# NOTE: the large payloads (watchdogs and some agents) are regenerated on every download, so the live hash differs.
+# NOTE: the operator rebuilds payloads; for about an hour three watchdogs were served with other hashes.
 # name	component	arch	sha256
 arbfcw	agent	m68k	9f0e66a17d5da0b7a1ec6e2f447c9d8d6bcd296b84ffbec419b6c2dfe7fd64e2
 axwrba	agent	mipsle	d15423c1924489c305b6b16ddd338162f36facd7d2af43a1444294c56fe75381

@@ -3,8 +3,8 @@
    Seen 2026-12-30 on an internet-facing honeypot, delivered through Apache CVE-2021-42013
    from hxxp://175.100.42.26:8080/api/v1/loader.sh
    Write-up: https://github.com/Pelos747/honeypot-notes/blob/main/notes/2026-12-30-apache-cve-2021-42013-netd-loader.md
-   Some Go watchdog builds are regenerated on every download (new hash each time), so these rules match on
-   strings instead of hashes.
+   The operator rebuilds payloads (hashes change between deployments), so these rules match on strings
+   instead of hashes.
    Author: Pelos747 · License: CC0 1.0
 */
 
