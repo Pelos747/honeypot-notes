@@ -11,7 +11,7 @@ Cada nota tiene un resumen en español y el detalle técnico en inglés.
 | 2026-12-30 | [Apache CVE-2021-42013 → "systemd-netd" multi-arch loader](notes/2026-12-30-apache-cve-2021-42013-netd-loader.md) | initial access, Linux persistence, LD_PRELOAD rootkit, polymorphic payloads |
 | 2026-12-30 | [72,000 RDP attempts in 26 hours: the `mstshash` cookie](notes/2026-12-30-rdp-bruteforce-mstshash.md) | RDP brute force, detection |
 
-Indicators (hashes, paths, IPs) are in [`iocs/`](iocs/) and detection rules in [`yara/`](yara/). URLs in the notes are defanged (`hxxp://`).
+Indicators (hashes, paths, IPs) are in [`iocs/`](iocs/) and detection rules in [`yara/`](yara/), also deployed on [YARAify](https://yaraify.abuse.ch/user/52246/) for live hunting. URLs in the notes are defanged (`hxxp://`).
 
 ## Method
 
